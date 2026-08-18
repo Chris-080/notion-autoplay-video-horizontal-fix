@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peach Cobbler</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #111;
+      font-family: Arial, sans-serif;
+    }
+    .video-container {
+      width: min(100%, 1200px);
+      padding: 20px;
+    }
+    video {
+      display: block;
+      width: 100%;
+      max-height: 90vh;
+      border-radius: 12px;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+  <main class="video-container">
+    <video controls playsinline preload="metadata">
+      <source
+        src="https://res.cloudinary.com/gggalbsq/video/upload/v1787034567/peach_cobbler_02.26.mp4"
+        type="video/mp4"
+      >
+      Trình duyệt của bạn không hỗ trợ phát video.
+    </video>
+  </main>
+</body>
+</html>
